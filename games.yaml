@@ -20,6 +20,8 @@ payload:
   - PROCESS-NAME,SGuardSvc64.exe # Anti-Cheat Expert
   - PROCESS-NAME,SGuardUpdate64.exe # Anti-Cheat Expert
   - PROCESS-NAME,ACE-Service64.exe # Anti-Cheat Expert
+  - PROCESS-NAME,EAAntiCheat.GameService.exe # Javelin Anti-Cheat
+  - PROCESS-NAME,EAAntiCheat.Installer.exe # Javelin Anti-Cheat Installer
 
   # Unreal Engine games
   - PROCESS-NAME-REGEX,(?i).*Win64-Shipping.*
@@ -228,9 +230,9 @@ payload:
   # Riot
   # PC
   - PROCESS-NAME,VALORANT-Win64-Shipping.exe
-  - PROCESS-NAME,LeagueClient.exe
-  - PROCESS-NAME,RiotClientServices.exe
-  - PROCESS-NAME,LeagueClientUxRender.exe
+  #- PROCESS-NAME,LeagueClient.exe
+  #- PROCESS-NAME,RiotClientServices.exe
+  #- PROCESS-NAME,LeagueClientUxRender.exe
   - PROCESS-NAME,League of Legends.exe
   #- PROCESS-NAME-REGEX,(?i).*\\Riot Games\\.*
 
@@ -251,7 +253,7 @@ payload:
   - PROCESS-NAME,NMS.exe
 
   # Heroes Of The Storm
-  - PROCESS-NAME,HeroesOfTheStorm_x64.exe
+  - PROCESS-NAME,HeroesOfTheStorm_x64.exe # doesnt work
 
   # AstrumPlay
   - PROCESS-NAME-REGEX,(?i)^AstrumPlay
