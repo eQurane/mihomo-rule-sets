@@ -261,3 +261,7 @@ payload:
   # THE FINALS
   - PROCESS-NAME,Discovery.exe
   - PROCESS-NAME,Discovery-d.exe
+
+  # V Rising
+  - PROCESS-NAME,VRising.exe
+  - PROCESS-NAME,VRisingServer.exe
