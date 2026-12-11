@@ -1,6 +1,8 @@
 payload:
   - DOMAIN,sub.libertyconnect.space # sub.libertyconnect.space
-  - DOMAIN,epicgamescdn.com # EGS cdn downloading (egs-cloudfront-chunks.epicgamescdn.com:443)
+  - DOMAIN-SUFFIX,epicgamescdn.com # EGS cdn downloading (egs-cloudfront-chunks.epicgamescdn.com:443)
+  - DOMAIN-REGEX,^epicgames-download\d+\.akamaized\.net$ # EGS cdn downloading (epicgames-download1.akamaized.net)
+  - DOMAIN,download.epicgames.com # Скачивание из EGS (old IG)
   # - DOMAIN-REGEX,epicgames.com # Epic Games Launcher
   - DOMAIN-SUFFIX,reimg.org # remanga images
   - DOMAIN-SUFFIX,reimg2.org # remanga images
